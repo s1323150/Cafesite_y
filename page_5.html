@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Contact | Tarte Café</title>
+<meta content="Tarte Caféへのお問い合わせはこちらから。ご質問やご不明な点など、お気軽にお問い合わせください。" name="description"/>
+<link href="css/style.css" rel="stylesheet"/>
+<script defer="" src="js/main.js"></script>
+</head>
+<body>
+<header class="header">
+<div class="container header-inner">
+<h1><a class="site-logo" href="index.html">Tarte Café</a></h1>
+<nav aria-label="グローバルナビゲーション" class="nav"><ul class="nav-list"><li><a class="nav-link" href="index.html">Tarte Café</a></li><li><a class="nav-link" href="page_2.html">About</a></li><li><a class="nav-link" href="page_3.html">Menu</a></li><li><a class="nav-link" href="page_4.html">Access</a></li><li><a aria-current="page" class="nav-link" href="page_5.html">Contact</a></li></ul></nav>
+</div>
+</header>
+<main class="main-content">
+<section aria-label="Contactページヘッダー" class="page-hero">
+<div class="container hero-container">
+<div class="hero-text">
+<h1>Contact</h1>
+<p>お問い合わせ</p>
+<p>
+          ご不明な点やご質問がございましたら、<br/>
+          下記のフォームよりお気軽にお問い合わせください。<br/>
+          内容を確認のうえ、通常営業日2～3日以内にご返信させていただきます。<br/>
+          ※土日祝日・年末年始・夏季休業などは、<br/>
+          対応にお時間をいただく場合がございます。<br/>
+          あらかじめご了承ください。
+        </p>
+</div>
+<div class="hero-image">
+<img alt="Tarte Caféの店内" src="assets/original_025_f8e9eb5306.png"/>
+</div>
+</div>
+</section>
+<section aria-label="お問い合わせフォームとFAQ、店舗情報" class="contact-section">
+<div class="container">
+<div class="info-card"><form action="https://s1323150.github.io/TarteCafe_site/contact.html" class="card form-card" method="get">
+<fieldset>
+<legend>
+<svg aria-hidden="true" fill="#d87c8c" height="24" viewbox="0 0 24 24" width="24"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04a1.003 1.003 0 0 0 0-1.42l-2.34-2.34a1.003 1.003 0 0 0-1.42 0l-1.83 1.83 3.75 3.75 1.84-1.82z"></path></svg>
+            form お問い合わせフォーム
+          </legend>
+<div class="form-group">
+<label for="name">お名前 <span>必須</span></label>
+<input aria-required="true" id="name" name="name" placeholder="例）山田 花子" required="" type="text"/>
+</div>
+<div class="form-group">
+<label for="email">メールアドレス <span>必須</span></label>
+<input aria-required="true" id="email" name="email" placeholder="例）hanako@example.com" required="" type="email"/>
+</div>
+<div class="form-group">
+<label for="tel">電話番号 <span>任意</span></label>
+<input id="tel" name="tel" pattern="[\d\-]+" placeholder="例）03-1234-5678" type="tel"/>
+</div>
+<fieldset class="form-group">
+<legend>
+              お問い合わせ項目 <span>必須</span>
+</legend>
+<div>
+<label><input aria-required="true" name="category" required="" type="radio" value="メニューについて"/> メニューについて</label>
+<label><input name="category" type="radio" value="店舗について"/> 店舗について</label>
+<label><input name="category" type="radio" value="ご予約について"/> ご予約について</label>
+<label><input name="category" type="radio" value="アレルギーについて"/> アレルギーについて</label>
+<label><input name="category" type="radio" value="その他"/> その他</label>
+</div>
+</fieldset>
+<div class="form-group">
+<label for="message">お問い合わせ内容 <span>必須</span></label>
+<textarea aria-required="true" id="message" name="message" placeholder="ご質問やお問い合わせ内容をご入力ください" required="" rows="5"></textarea>
+</div>
+<p>
+            個人情報の取り扱いについては <a href="page_5.html#privacy">こちら</a> をご覧ください。
+          </p>
+<button class="btn btn-primary" type="submit">
+<svg aria-hidden="true" fill="#fff" height="20" viewbox="0 0 24 24" width="20"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path></svg>
+            送信する
+          </button>
+</fieldset>
+</form></div>
+<div class="card faq-card">
+<h2>
+<svg aria-hidden="true" fill="#d87c8c" height="24" viewbox="0 0 24 24" width="24"><circle cx="12" cy="12" fill="none" r="10" stroke="#d87c8c" stroke-width="2"></circle><text fill="#d87c8c" font-size="14" font-weight="700" text-anchor="middle" x="12" y="17">?</text></svg>
+          faq よくあるご質問
+        </h2>
+<dl class="faq-list">
+<div class="faq-item">
+<dt>Q. 予約はできますか？</dt>
+<dd>
+              現在、席のご予約は承っておりません。<br/>
+              ご来店いただいた順番にご案内しております。
+            </dd>
+</div>
+<div class="faq-item">
+<dt>Q. テイクアウトはできますか？</dt>
+<dd>
+              一部の商品をテイクアウトでご利用いただけます。<br/>
+              詳しくはスタッフまでお問い合わせください。
+            </dd>
+</div>
+<div class="faq-item">
+<dt>Q. アレルギー対応はできますか？</dt>
+<dd>
+              原材料について確認いたしますので、<br/>
+              ご注文前にスタッフまでお気軽にお尋ねください。
+            </dd>
+</div>
+<div class="faq-item">
+<dt>Q. 営業時間を教えてください。</dt>
+<dd>
+              10:00～19:00です。<br/>
+              毎週水曜日が定休日となります。
+            </dd>
+</div>
+</dl>
+</div>
+<div class="card info-card">
+<h2>
+<svg aria-hidden="true" fill="#d87c8c" height="24" viewbox="0 0 24 24" width="24"><circle cx="12" cy="12" fill="none" r="10" stroke="#d87c8c" stroke-width="2"></circle><text fill="#d87c8c" font-size="14" font-weight="700" text-anchor="middle" x="12" y="17">i</text></svg>
+          information お問い合わせ先
+        </h2>
+<address>
+<strong>Tarte Café</strong>
+          TEL：03-1234-5678<br/>
+          営業時間：10:00～19:00<br/>
+          定休日：水曜日
+        </address>
+<div class="map">
+<iframe allowfullscreen="" height="180" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.1234567890123!2d139.70000000000002!3d35.68950000000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188c0a00000001%3A0x123456789abcdef0!2z44CSMTAwLTAwMDEg5p2x5Lqs6YO95paw5a6_5Yy65p2x5Lqs6YO95paw5a6_5Yy65p2x5Lqs6YO95paw5a6_5Yy6!5e0!3m2!1sja!2sjp!4v1698000000000!5m2!1sja!2sjp" title="Tarte Caféの地図" width="100%"></iframe>
+</div>
+</div>
+</div>
+</section>
+<section class="container" id="privacy">
+<p>ご入力いただいた個人情報は、お問い合わせへの回答および対応のためにのみ使用いたします。</p>
+</section>
+</main>
+<footer class="footer">
+<div class="container">
+    ©Tart Cafe
+  </div>
+</footer>
+</body>
+</html>
