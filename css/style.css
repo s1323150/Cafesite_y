@@ -939,4 +939,140 @@ footer > div {
     text-align: center !important;
   }
 }
+/* ==========================================================================
+   PC・スマホ共通：ハンバーガー非表示＆ピンク・ブラウン基調の横一列メニュー最適化
+   ========================================================================== */
+
+/* ハンバーガーボタンがある場合は非表示にする */
+.hamburger,
+.hamburger-btn,
+.menu-toggle,
+#menu-btn {
+  display: none !important;
+}
+
+/* ヘッダー全体のデザイン統一（style_4.cssの優しいピンクベージュ背景を維持） */
+header {
+  background-color: #fff8f8 !important;
+  border-bottom: 1px solid #f3d7db !important;
+  color: #5a2e1a !important;
+}
+
+header .site-logo {
+  font-family: 'Georgia', serif !important;
+  color: #5a2e1a !important;
+  white-space: nowrap !important;
+}
+
+/* PC・スマホ問わずナビゲーションを常に横並びで表示 */
+header nav.nav {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+}
+
+header .nav-list {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+header .nav-list li {
+  margin: 0 !important;
+}
+
+header .nav-list li a {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 8px 14px !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  color: #5a2e1a !important;
+  border-radius: 8px !important;
+  white-space: nowrap !important;
+  transition: background-color 0.2s ease, color 0.2s ease !important;
+}
+
+header .nav-list li a:hover,
+header .nav-list li a:focus,
+header .nav-list li a.active,
+header .nav-list li a[aria-current="page"] {
+  background-color: #f7c1c9 !important;
+  color: #7f2a3e !important;
+}
+
+/* 右端（お問い合わせ等）のコーラルピンクボタンを維持 */
+header .nav-list li:last-child a {
+  background-color: #f7a1ab !important;
+  color: #1e293b !important;
+  box-shadow: 0 2px 6px rgba(247, 161, 171, 0.4) !important;
+}
+
+header .nav-list li:last-child a:hover,
+header .nav-list li:last-child a:focus {
+  background-color: #d66a78 !important;
+  color: #ffffff !important;
+}
+
+/* スマホ画面（768px以下）でも2段落ちさせず横一列にピタッと収める */
+@media (max-width: 768px) {
+  header .container,
+  header > div {
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 10px 12px !important;
+    gap: 8px !important;
+  }
+
+  header .site-logo {
+    font-size: 1.3rem !important;
+  }
+
+  header nav.nav {
+    width: 100% !important;
+    margin-left: 0 !important;
+    justify-content: center !important;
+  }
+
+  header .nav-list {
+    width: 100% !important;
+    justify-content: space-between !important;
+    gap: 4px !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  header .nav-list::-webkit-scrollbar {
+    display: none;
+  }
+
+  header .nav-list li {
+    flex: 1 1 auto;
+    text-align: center;
+  }
+
+  header .nav-list li a {
+    width: 100% !important;
+    padding: 7px 6px !important;
+    font-size: 12.5px !important;
+  }
+
+  /* スマホ時はアイコン（🏠・✉）を少し小さくして文字がはみ出さないように調整 */
+  header .nav-list li:first-child a::before,
+  header .nav-list li:last-child a::before {
+    font-size: 0.95rem !important;
+    margin-right: 3px !important;
+  }
+}
 
