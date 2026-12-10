@@ -939,6 +939,9 @@ footer > div {
     text-align: center !important;
   }
 }
+
+
+
 /* ==========================================================================
    PC・スマホ共通：ハンバーガー非表示＆ピンク・ブラウン基調の横一列メニュー最適化
    ========================================================================== */
@@ -1023,6 +1026,8 @@ header .nav-list li:last-child a:focus {
   color: #ffffff !important;
 }
 
+
+
 /* スマホ画面（768px以下）でも2段落ちさせず横一列にピタッと収める */
 @media (max-width: 768px) {
   header .container,
@@ -1076,3 +1081,40 @@ header .nav-list li:last-child a:focus {
   }
 }
 
+
+
+/* 店舗情報カード・表の枠と文字をすべて中央揃えにする（最下部配置） */
+body main.main-content .info-card,
+body main.main-content .info-shop,
+body main.main-content .info-card .info-list,
+body main.main-content .transportation-list,
+body main.main-content .transportation-list dt,
+body main.main-content .transportation-list dd {
+  text-align: center !important;
+  align-items: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+body main.main-content .info-card .info-list {
+  list-style: none !important;
+  padding: 0 !important;
+}
+
+body main.main-content .shop-table {
+  display: table !important;
+  width: 100% !important;
+  max-width: 480px !important;
+  margin: 16px auto 0 !important;
+  border-collapse: collapse !important;
+}
+
+body main.main-content .shop-table th,
+body main.main-content .shop-table td {
+  display: table-cell !important;
+  width: 50% !important;
+  text-align: center !important;
+  vertical-align: middle !important;
+  padding: 12px 10px !important;
+  border-bottom: 1px solid #f3d7db !important;
+}
